@@ -1,0 +1,92 @@
+<!--
+  Author      : Anas Sadek
+  File        : Contacs.html
+  Course      : CST8285 Section 312
+  Date        : July 2025
+  Description : Contact page of personal portfolio website
+-->
+
+<!-- Declare HTML5 document type -->
+<!DOCTYPE html>
+
+<!-- Set language to English -->
+<html lang="en">
+  <head>
+    <!-- Set character encoding to UTF-8 -->
+    <meta charset="UTF-8" />
+
+    <!-- Configure viewport for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Set the page title -->
+    <title>Contact – Anas Sadek</title>
+
+    <!-- Link external CSS stylesheet -->
+    <link rel="stylesheet" href="../Css/style.css" />
+  </head>
+
+  <!-- Begin visible content -->
+  <body>
+    <!-- Site header with name and navigation -->
+    <header>
+      <div class="container">
+        <h1>Anas Sadek</h1>
+
+        <!-- Navigation bar -->
+        <nav class="navbar">
+          <a href="Index.html">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="Projects.html">Projects</a>
+          <a href="Contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main content container -->
+    <main class="container">
+      <!-- Contact form section -->
+      <div class="section" id="contact">
+        <h2>Contact Me</h2>
+
+        <!-- Contact form -->
+        <form action="#" method="POST" class="contact-form">
+          <!-- Name input -->
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <!-- Email input -->
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <!-- Message textarea -->
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <!-- Submit button -->
+
+          <div class="form-buttons">
+            <button type="submit">Submit</button>
+            <!-- Clear button -->
+            <button type="reset">Clear</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- Page footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 ANAS SADEK</p>
+      </div>
+    </footer>
+
+<!-- Prevent default form submission and show a simulated alert instead -->
+    <script>
+  document.querySelector("form").addEventListener("submit", function(e) {
+    e.preventDefault(); // stop the form from reloading the page
+    alert("Form submitted! (simulation)");
+  });
+  </script>
+
+  </body>
+</html>

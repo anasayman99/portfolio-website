@@ -1,0 +1,181 @@
+<!--
+  Author      : Anas Sadek
+  File        : Projects.html
+  Course      : CST8285 Section 312
+  Date        : July 2025
+  Description : Projects page with slideshow of key software projects
+-->
+
+<!-- Declare HTML5 document type -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Set character encoding to UTF-8 -->
+  <meta charset="UTF-8" />
+
+  <!-- Enable responsive scaling on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Page title shown in browser tab -->
+  <title>Projects – Anas Sadek</title>
+
+  <!-- Link to external CSS stylesheet -->
+  <link rel="stylesheet" href="../Css/style.css" />
+
+  <!-- Defer loading of JavaScript slideshow functionality -->
+  <script defer src="../Js/projects.js"></script>
+</head>
+
+<!-- Begin visible page content -->
+
+<body>
+  <!-- Page header section -->
+  <header>
+    <div class="container">
+      <h1>Anas Sadek</h1>
+
+      <!-- Navigation menu -->
+      <nav class="navbar">
+        <a href="Index.html">Home</a>
+        <a href="Resume.html">Resume</a>
+        <a href="Projects.html">Projects</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content container -->
+  <main class="container">
+    <!-- Project section wrapper -->
+    <div class="section" id="projects">
+      <!-- Section heading -->
+      <h2>My Projects</h2>
+
+      <!-- Slideshow container for projects -->
+      <div class="project-slideshow">
+        <!-- First project: visible by default -->
+        <div class="project-slide active">
+          <h3>Runners Web Application</h3>
+          <em>April 2025 – Personal Project, Ottawa</em>
+          <img src="../Images/runnerz-api.png" alt="Screenshot of REST API tested using HTTP requests in IntelliJ"
+            class="project-image">
+          <ul>
+            <li>
+              Built a RESTful backend in Spring Boot 3 with MVC architecture
+              for managing running activities.
+            </li>
+            <li>
+              Implemented CRUD operations, JSON de-serialization (Jackson),
+              validation, logging, dependency injection, and immutable
+              modelling with Java records.
+            </li>
+            <li>
+              Configured PostgreSQL (pg-admin, SQL scripts) and H2 databases;
+              automated data loading with CommandLineRunner.
+            </li>
+            <li>
+              Tested APIs with Postman; built comprehensive JUnit 5 tests for
+              CRUD operations in controller/repository layers and
+              MockRestServiceServer tests for external REST API clients.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Second project -->
+        <div class="project-slide">
+          <h3>Mobile Shop Management System</h3>
+          <em>August 2023 – Personal Project, Ottawa</em>
+          <img src="../Images/mobile-shop-login.png"
+            alt="Java application login interface with Access database connection using JDBC" class="project-image">
+
+          <ul>
+            <li>
+              Developed a Java application for managing mobile and laptop
+              inventories with persistent storage in Microsoft Access.
+            </li>
+            <li>
+              Implemented CRUD operations and user authentication (Sign
+              In/Sign Up) using JDBC and SQL queries.
+            </li>
+            <li>
+              Integrated UCanAccess driver to establish database connectivity
+              and execute queries from Java.
+            </li>
+            <li>
+              Designed modular, object-oriented classes to handle product and
+              user data.
+            </li>
+            <li>
+              Resolved schema and driver compatibility issues during database
+              integration.
+            </li>
+          </ul>
+        </div>
+
+
+        <!-- Third project -->
+        <div class="project-slide">
+          <h3>Database Projects – Video Game Library</h3>
+          <em>March 2025 – Academic Projects, Ottawa</em>
+          <img src="../Images/Video-Game-Library-Physical-Schema.png"
+            alt="ER diagram of video game library database project" class="project-image">
+          <ul>
+            <li>Developed a relational database for managing personal video game libraries with SQL Server backend and
+              Access frontend.</li>
+            <li>Modeled advanced relationships: is-a (digital/physical), many-to-many (collections, platforms), and
+              hierarchical achievements.</li>
+            <li>Created intuitive Access forms for game tracking, achievements, collections, and player data management.
+            </li>
+            <li>Implemented strict business rules: unique usernames, ratings within bounds, non-negative hours, and
+              prerequisite-based achievements.</li>
+          </ul>
+        </div>
+
+
+        <!-- Fourth project -->
+        <div class="project-slide">
+          <h3>Personal Portfolio Website</h3>
+          <em>July 2025 – Academic Project, Ottawa</em>
+          <img src="../Images/anas-portfolio-preview.png" alt="Screenshot of personal portfolio website homepage"
+            class="project-image">
+          <ul>
+            <li>
+              Designed and developed a responsive personal portfolio using HTML5, CSS3, and vanilla JavaScript,
+              optimized for both desktop and mobile.
+            </li>
+            <li>
+              Built an interactive JavaScript-based slideshow with navigation controls, dynamic slide switching, smooth
+              fade animations, and fallback handling for non-JS environments.
+            </li>
+            <li>
+              Leveraged modern CSS features like variables, flexbox, gradients, transitions, and media queries to ensure
+              a clean, animated layout with smooth responsiveness.
+            </li>
+            <li>
+              Ensured cross-browser consistency and semantic structure for accessibility and SEO, tested across Chrome,
+              Firefox, Edge, and mobile browsers.
+            </li>
+
+          </ul>
+        </div>
+      </div>
+
+      <!-- Slideshow control buttons -->
+      <div class="slideshow-controls">
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Page footer section -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 ANAS SADEK</p>
+    </div>
+  </footer>
+</body>
+
+</html>
